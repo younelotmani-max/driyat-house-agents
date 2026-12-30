@@ -2,9 +2,7 @@ name: DRIYAT HOUSE Multi-Agent Runner (0 DH)
 
 on:
   schedule:
-    # Daily report every morning at 08:00 UTC (09:00 Morocco)
     - cron: "0 8 * * *"
-    # Weekly 7-agent plan every Monday at 09:00 UTC (10:00 Morocco)
     - cron: "0 9 * * 1"
   workflow_dispatch:
     inputs:
@@ -37,14 +35,12 @@ permissions:
 jobs:
   run-agents:
     runs-on: self-hosted
+    defaults:
+      run:
+        shell: bash
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-
-      - name: Setup Python 3.12
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
 
       - name: Install zero-cost dependencies
         run: |
@@ -54,9 +50,9 @@ jobs:
       - name: Run ingestion & multi-agent system
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          GROQ_MODEL: ${{ vars.GROQ_MODEL || 'llama-3.3-70b-versatile' }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
           GMAIL_SENDER: ${{ secrets.GMAIL_SENDER }}
           GMAIL_TO: ${{ secrets.GMAIL_TO }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
@@ -66,6 +62,10 @@ jobs:
           GOOGLE_SHEET_ID: ${{ secrets.GOOGLE_SHEET_ID }}
           GOOGLE_DRIVE_FOLDER_ID: ${{ secrets.GOOGLE_DRIVE_FOLDER_ID }}
         run: |
+          GEMINI_MODEL="${GEMINI_MODEL:-gemini-3.5-flash-lite}"
+          GROQ_MODEL="${GROQ_MODEL:-llama-3.3-70b-versatile}"
+          export GEMINI_MODEL GROQ_MODEL
+
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             if [ "${{ inputs.task }}" = "ingest_only" ]; then
               python run_driyat.py --ingest-only
