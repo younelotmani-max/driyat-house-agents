@@ -1,0 +1,19 @@
+agent_id: marketing_growth
+display_name: "Marketing & Growth Agent"
+kb_folders:
+  - 01_BRAND
+  - 02_PRODUCT
+  - 03_MARKETING
+  - 06_FINANCE
+approval_gates:
+  - META_ADS_BUDGET
+forbidden_patterns:
+  - guaranteed roas
+  - guaranteed sales
+  - cures
+  - endometriosis cure
+  - medical treatment
+critique_focus:
+  - Funnel clarity for Moroccan COD buyers
+  - Paid-ad readiness gate compliance
+  - Separation of facts vs hypotheses vs à vérifier

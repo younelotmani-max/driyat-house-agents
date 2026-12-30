@@ -1,0 +1,19 @@
+agent_id: customer_care_qa
+display_name: "Customer Care & QA Agent"
+kb_folders:
+  - 01_BRAND
+  - 02_PRODUCT
+  - 05_OPERATIONS
+  - 07_REPORTS
+approval_gates: []
+veto_power: true
+forbidden_patterns:
+  - legally compliant guaranteed
+  - medical guarantee
+  - invented review
+  - fake promise
+critique_focus:
+  - Zero fabricated numbers, specs, or reviews
+  - Brand name consistency (DRIYAT HOUSE, not DRIYAT SHOP)
+  - Respectful, accurate Darija/French customer tone
+  - Mandatory approval tags present on gated proposals

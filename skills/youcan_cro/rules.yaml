@@ -1,0 +1,19 @@
+agent_id: youcan_cro
+display_name: "YouCan & CRO Agent"
+kb_folders:
+  - 01_BRAND
+  - 02_PRODUCT
+  - 05_OPERATIONS
+  - 06_FINANCE
+approval_gates:
+  - YOUCAN_PRICE_PROMO
+forbidden_patterns:
+  - fake countdown
+  - fake reviews
+  - 4.9/5 stars
+  - only 3 left
+  - livre en 24h guaranteed
+critique_focus:
+  - Mobile-first Moroccan COD checkout clarity
+  - Zero fabricated specs/reviews/urgency
+  - Price/promo changes gated behind human approval

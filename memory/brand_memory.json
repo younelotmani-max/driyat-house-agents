@@ -1,0 +1,36 @@
+{
+  "brand_name": "DRIYAT HOUSE",
+  "legacy_names": ["DRIYAT SHOP"],
+  "platform": "YouCan",
+  "market": "Morocco (COD)",
+  "languages": ["Darija", "French"],
+  "palette": {
+    "warm_ivory": {"hex": "#F5EDE4", "ratio_pct": 80},
+    "dusty_burgundy": {"hex": "#754C50", "ratio_pct": 15},
+    "soft_rose": {"hex": "#D9A9A9", "ratio_pct": 5}
+  },
+  "primary_product": {
+    "name": "Ceinture chauffante",
+    "selling_price_mad": 189,
+    "free_shipping": true,
+    "sample_unit_cost_mad_incl_box": 50,
+    "samples_purchased": 2,
+    "starting_capital_mad": 1500,
+    "remaining_capital_mad_arithmetic": 1400,
+    "specs_status": "à vérifier"
+  },
+  "instagram_handle": "à vérifier",
+  "human_approval_required_for": [
+    "META_ADS_BUDGET",
+    "YOUCAN_PRICE_PROMO",
+    "DRIVE_SHEETS_MUTATION"
+  ],
+  "strict_guardrails": {
+    "no_invented_numbers": true,
+    "no_medical_claims": true,
+    "no_fake_reviews_or_scarcity": true,
+    "block_ad_spend_if_margin_negative_or_unknown": true,
+    "max_debate_rounds": 3
+  },
+  "updated_at": "2026-12-30T20:45:00Z"
+}

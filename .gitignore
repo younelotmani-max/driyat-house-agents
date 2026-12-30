@@ -1,0 +1,18 @@
+# Secrets — NEVER commit!
+.env
+*.pem
+service_account*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Temp extraction
+inbox/_extracted/
+
+# OS
+.DS_Store
+Thumbs.db

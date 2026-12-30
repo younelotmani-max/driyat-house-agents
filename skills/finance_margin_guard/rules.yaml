@@ -1,0 +1,18 @@
+agent_id: finance_margin_guard
+display_name: "Finance & Margin Guard Agent"
+kb_folders:
+  - 02_PRODUCT
+  - 06_FINANCE
+  - 07_REPORTS
+approval_gates:
+  - META_ADS_BUDGET
+  - YOUCAN_PRICE_PROMO
+veto_power: true
+forbidden_patterns:
+  - assume shipping is 20
+  - assume return rate is
+  - pure profit of 139
+critique_focus:
+  - Exact deterministic math (Python-backed)
+  - Hard spend block when margin <= 0 or inputs missing
+  - Matching closed windows for CPA / ROAS metrics

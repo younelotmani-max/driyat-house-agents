@@ -1,0 +1,31 @@
+{
+  "_comment": "Fill ONLY verified figures. Leave unknown fields as null (never guess!). Paid Meta Ads are BLOCKED until all required cost/rate fields are verified and net margin is strictly > 0 DH.",
+  "currency": "MAD",
+  "product_name": "Ceinture chauffante",
+  "confirmed_facts": {
+    "selling_price_mad": 189.0,
+    "shipping_charged_to_customer_mad": 0.0,
+    "free_shipping_offer": true,
+    "sample_unit_cost_mad_incl_box": 50.0,
+    "samples_purchased": 2,
+    "starting_capital_mad": 1500.0,
+    "capital_spent_on_samples_mad": 100.0,
+    "capital_remaining_arithmetic_mad": 1400.0
+  },
+  "inputs_to_verify": {
+    "bulk_unit_cost_mad": null,
+    "packaging_extra_mad": null,
+    "shipping_fee_delivered_mad": null,
+    "return_fee_rto_mad": null,
+    "cod_fee_mad": null,
+    "youcan_fee_per_order_mad": null,
+    "confirmation_rate": null,
+    "delivery_rate": null,
+    "target_meta_cpa_per_delivered_order_mad": null
+  },
+  "guardrails": {
+    "min_required_margin_before_ads_mad": 1.0,
+    "min_required_margin_after_ads_mad": 1.0,
+    "block_if_any_required_input_null": true
+  }
+}

@@ -1,0 +1,19 @@
+agent_id: design_reels_creative
+display_name: "Design, Reels & Creative Agent"
+kb_folders:
+  - 01_BRAND
+  - 02_PRODUCT
+  - 04_CONTENT
+brand_palette:
+  warm_ivory: "#F5EDE4"
+  dusty_burgundy: "#754C50"
+  soft_rose: "#D9A9A9"
+approval_gates: []
+forbidden_patterns:
+  - before and after medical
+  - fake badge
+  - "#000000 heavy theme"
+critique_focus:
+  - Palette ratio compliance (80/15/5)
+  - Smartphone producibility on low budget
+  - No invented product hardware details

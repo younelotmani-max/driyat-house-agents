@@ -1,0 +1,83 @@
+[
+  {
+    "original_upload": "media_1798663348143_502cba20.zip",
+    "stored_as": "archive_raw/uploads/instagram-agent.zip",
+    "size_bytes": 81116,
+    "sha256": "46808b50f76e0fd1769a903743b078484e7619e472ebd0e668e42e937d019abc",
+    "status": "canonical_raw",
+    "duplicate_of": null,
+    "ingested_at": "2026-12-30T20:46:42.031113+00:00"
+  },
+  {
+    "original_upload": "media_1798663364701_9f6ad6d8.zip",
+    "stored_as": "archive_raw/uploads/Publication_Instagram_-_DRIYAT_SHOP__Elevate_Your_Lifestyle_(1).zip",
+    "size_bytes": 1925544,
+    "sha256": "d27a53574486541bf9120255276db74577be581b590f3e1d3276adeeb6ece9b8",
+    "status": "canonical_raw",
+    "duplicate_of": null,
+    "ingested_at": "2026-12-30T20:46:42.056772+00:00"
+  },
+  {
+    "original_upload": "media_1798663377566_864a5bc2.zip",
+    "stored_as": "archive_raw/duplicates/instagram-agent__upload2.zip",
+    "size_bytes": 81116,
+    "sha256": "46808b50f76e0fd1769a903743b078484e7619e472ebd0e668e42e937d019abc",
+    "status": "exact_duplicate",
+    "duplicate_of": "instagram-agent.zip",
+    "ingested_at": "2026-12-30T20:46:42.064212+00:00"
+  },
+  {
+    "original_upload": "media_1798663388374_54872d82.docx",
+    "stored_as": "archive_raw/uploads/DRIYAT_SHOP_PART_1_Market_Strategy_Product_Customer_Research.docx",
+    "size_bytes": 38771,
+    "sha256": "c757b1982083e3512d2dc68688b0225458a3c3dca33efc379ca3bdc73299f84e",
+    "status": "canonical_raw",
+    "duplicate_of": null,
+    "ingested_at": "2026-12-30T20:46:42.076302+00:00"
+  },
+  {
+    "original_upload": "media_1798663396585_a04337ec.docx",
+    "stored_as": "archive_raw/uploads/DRIYAT_SHOP_PART_2_Brand_Design_Content_Creative_Production.docx",
+    "size_bytes": 38932,
+    "sha256": "235c2fd8a1a43fad56a2bdfd61e9b8be88d651bbb637fa90d929de1bf8bedde7",
+    "status": "canonical_raw",
+    "duplicate_of": null,
+    "ingested_at": "2026-12-30T20:46:42.085430+00:00"
+  },
+  {
+    "original_upload": "media_1798663406672_ad2da6e9.docx",
+    "stored_as": "archive_raw/uploads/DRIYAT_SHOP_Marketing_Skills_Audit_AI_Allocation.docx",
+    "size_bytes": 40352,
+    "sha256": "e8e5fb0a9e560d48a49779a2d26f6a6fb39b26ac9244004d6bbc1bbeff783fd1",
+    "status": "canonical_raw",
+    "duplicate_of": null,
+    "ingested_at": "2026-12-30T20:46:42.093589+00:00"
+  },
+  {
+    "original_upload": "media_1798663420726_2802e4a8.docx",
+    "stored_as": "archive_raw/uploads/DRIYAT_SHOP_PART_3_Acquisition_SEO_Advertising_Measurement.docx",
+    "size_bytes": 38625,
+    "sha256": "847e42c50984a5d248a987ab833c4ada7a519af977dc52d38f093571ba08ee6f",
+    "status": "canonical_raw",
+    "duplicate_of": null,
+    "ingested_at": "2026-12-30T20:46:42.103040+00:00"
+  },
+  {
+    "original_upload": "media_1798663435634_2dff462f.docx",
+    "stored_as": "archive_raw/uploads/DRIYAT_SHOP_PART_4_Ecommerce_Conversion_Customer_Ops_Retention.docx",
+    "size_bytes": 38745,
+    "sha256": "0de32f6d908771532433b4937315222aae1555dd94c0aebf1023309b1925c305",
+    "status": "canonical_raw",
+    "duplicate_of": null,
+    "ingested_at": "2026-12-30T20:46:42.113177+00:00"
+  },
+  {
+    "original_upload": "media_1798663448783_d0578367.jpg",
+    "stored_as": "archive_raw/uploads/DRIYAT_HOUSE_Logo.jpg",
+    "size_bytes": 65200,
+    "sha256": "46c9515e18996dfc26854ebf1acd3fedcb6aa788b55afb9a59936eb6220a64bb",
+    "status": "canonical_raw",
+    "duplicate_of": null,
+    "ingested_at": "2026-12-30T20:46:42.122922+00:00"
+  }
+]

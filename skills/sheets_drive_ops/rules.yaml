@@ -1,0 +1,15 @@
+agent_id: sheets_drive_ops
+display_name: "Sheets & Drive Ops Agent"
+kb_folders:
+  - 07_REPORTS
+  - 99_ARCHIVE
+approval_gates:
+  - DRIVE_SHEETS_MUTATION
+forbidden_patterns:
+  - delete all
+  - rm -rf
+  - overwrite sheet without backup
+critique_focus:
+  - Provenance and SHA-256 traceability
+  - Zero destructive actions without human approval
+  - Order revenue recognized only when delivered and collected

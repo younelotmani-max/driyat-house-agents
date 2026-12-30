@@ -1,0 +1,186 @@
+{
+  "generated_at": "2026-12-30T21:27:41.348347+00:00",
+  "total_skills": 20,
+  "skills": [
+    {
+      "id": "customer_care_qa",
+      "name": "customer_care_qa",
+      "description": "Darija/FR customer service scripts, return/delay/defect handling, daily/weekly reporting, and final hallucination/claim QA for DRIYAT HOUSE.",
+      "category": "core_agent",
+      "skill_md": "skills/customer_care_qa/SKILL.md",
+      "has_rules_yaml": true,
+      "sha256": "fd9b2ce9926a0bc2"
+    },
+    {
+      "id": "design_reels_creative",
+      "name": "design_reels_creative",
+      "description": "Canva design briefs, Instagram/TikTok Reel concepts, shot lists, and strict visual brand direction (#F5EDE4, #754C50, #D9A9A9) for DRIYAT HOUSE.",
+      "category": "core_agent",
+      "skill_md": "skills/design_reels_creative/SKILL.md",
+      "has_rules_yaml": true,
+      "sha256": "7536c640d48453eb"
+    },
+    {
+      "id": "finance_margin_guard",
+      "name": "finance_margin_guard",
+      "description": "Strict unit economics calculator, margin protector (189 DH + free shipping), and hard ad-spend blocker for DRIYAT HOUSE.",
+      "category": "core_agent",
+      "skill_md": "skills/finance_margin_guard/SKILL.md",
+      "has_rules_yaml": true,
+      "sha256": "e0f390681be39174"
+    },
+    {
+      "id": "instagram_social/imported_instagram_agent/skills/ig-audit",
+      "name": "ig-audit",
+      "description": ">-",
+      "category": "imported_ig",
+      "skill_md": "skills/instagram_social/imported_instagram_agent/skills/ig-audit/SKILL.md",
+      "has_rules_yaml": false,
+      "sha256": "ece765baf4a08ef7"
+    },
+    {
+      "id": "instagram_social/imported_instagram_agent/skills/ig-caption",
+      "name": "ig-caption",
+      "description": ">-",
+      "category": "imported_ig",
+      "skill_md": "skills/instagram_social/imported_instagram_agent/skills/ig-caption/SKILL.md",
+      "has_rules_yaml": false,
+      "sha256": "44bd93bfbceabebd"
+    },
+    {
+      "id": "instagram_social/imported_instagram_agent/skills/ig-carousel",
+      "name": "ig-carousel",
+      "description": ">-",
+      "category": "imported_ig",
+      "skill_md": "skills/instagram_social/imported_instagram_agent/skills/ig-carousel/SKILL.md",
+      "has_rules_yaml": false,
+      "sha256": "de943e5720ea6e08"
+    },
+    {
+      "id": "instagram_social/imported_instagram_agent/skills/ig-comment",
+      "name": "ig-comment",
+      "description": ">-",
+      "category": "imported_ig",
+      "skill_md": "skills/instagram_social/imported_instagram_agent/skills/ig-comment/SKILL.md",
+      "has_rules_yaml": false,
+      "sha256": "c872ba255cd70f68"
+    },
+    {
+      "id": "instagram_social/imported_instagram_agent/skills/ig-dm",
+      "name": "ig-dm",
+      "description": ">-",
+      "category": "imported_ig",
+      "skill_md": "skills/instagram_social/imported_instagram_agent/skills/ig-dm/SKILL.md",
+      "has_rules_yaml": false,
+      "sha256": "6ce9eaf37997e90e"
+    },
+    {
+      "id": "instagram_social/imported_instagram_agent/skills/ig-human",
+      "name": "ig-human",
+      "description": ">-",
+      "category": "imported_ig",
+      "skill_md": "skills/instagram_social/imported_instagram_agent/skills/ig-human/SKILL.md",
+      "has_rules_yaml": false,
+      "sha256": "bd66947ff98edc0a"
+    },
+    {
+      "id": "instagram_social/imported_instagram_agent/skills/ig-plan",
+      "name": "ig-plan",
+      "description": ">-",
+      "category": "imported_ig",
+      "skill_md": "skills/instagram_social/imported_instagram_agent/skills/ig-plan/SKILL.md",
+      "has_rules_yaml": false,
+      "sha256": "4e42e13b8a044c23"
+    },
+    {
+      "id": "instagram_social/imported_instagram_agent/skills/ig-profile",
+      "name": "ig-profile",
+      "description": ">-",
+      "category": "imported_ig",
+      "skill_md": "skills/instagram_social/imported_instagram_agent/skills/ig-profile/SKILL.md",
+      "has_rules_yaml": false,
+      "sha256": "a2bda7e39066b71f"
+    },
+    {
+      "id": "instagram_social/imported_instagram_agent/skills/ig-reel",
+      "name": "ig-reel",
+      "description": ">-",
+      "category": "imported_ig",
+      "skill_md": "skills/instagram_social/imported_instagram_agent/skills/ig-reel/SKILL.md",
+      "has_rules_yaml": false,
+      "sha256": "fc0374ccc88485d9"
+    },
+    {
+      "id": "instagram_social/imported_instagram_agent/skills/ig-reply",
+      "name": "ig-reply",
+      "description": ">-",
+      "category": "imported_ig",
+      "skill_md": "skills/instagram_social/imported_instagram_agent/skills/ig-reply/SKILL.md",
+      "has_rules_yaml": false,
+      "sha256": "926f324f71939e36"
+    },
+    {
+      "id": "instagram_social/imported_instagram_agent/skills/ig-repurpose",
+      "name": "ig-repurpose",
+      "description": ">-",
+      "category": "imported_ig",
+      "skill_md": "skills/instagram_social/imported_instagram_agent/skills/ig-repurpose/SKILL.md",
+      "has_rules_yaml": false,
+      "sha256": "545f240a5f13657d"
+    },
+    {
+      "id": "instagram_social/imported_instagram_agent/skills/ig-story",
+      "name": "ig-story",
+      "description": ">-",
+      "category": "imported_ig",
+      "skill_md": "skills/instagram_social/imported_instagram_agent/skills/ig-story/SKILL.md",
+      "has_rules_yaml": false,
+      "sha256": "91ab3d60fa7ca870"
+    },
+    {
+      "id": "instagram_social/imported_instagram_agent/skills/ig-viral",
+      "name": "ig-viral",
+      "description": ">-",
+      "category": "imported_ig",
+      "skill_md": "skills/instagram_social/imported_instagram_agent/skills/ig-viral/SKILL.md",
+      "has_rules_yaml": false,
+      "sha256": "22c2e46a442b4f99"
+    },
+    {
+      "id": "instagram_social",
+      "name": "instagram_social",
+      "description": "30-day Instagram plan, scroll-stopping hooks, Darija/FR captions, stories, DMs, and comment strategy for DRIYAT HOUSE.",
+      "category": "core_agent",
+      "skill_md": "skills/instagram_social/SKILL.md",
+      "has_rules_yaml": true,
+      "sha256": "624012186ab3537b"
+    },
+    {
+      "id": "marketing_growth",
+      "name": "marketing_growth",
+      "description": "Meta Ads strategy, COD funnel architecture, and Moroccan acquisition angles for DRIYAT HOUSE.",
+      "category": "core_agent",
+      "skill_md": "skills/marketing_growth/SKILL.md",
+      "has_rules_yaml": true,
+      "sha256": "286ffd6f0f69ccb4"
+    },
+    {
+      "id": "sheets_drive_ops",
+      "name": "sheets_drive_ops",
+      "description": "Audit logging, deduplication, file taxonomy, and safe Google Drive / Google Sheets sync planning for DRIYAT HOUSE.",
+      "category": "core_agent",
+      "skill_md": "skills/sheets_drive_ops/SKILL.md",
+      "has_rules_yaml": true,
+      "sha256": "8e744b86f8c05984"
+    },
+    {
+      "id": "youcan_cro",
+      "name": "youcan_cro",
+      "description": "YouCan product page copy, mobile-first CRO, COD checkout optimization, FAQ, objection handling, and bundle ideas for DRIYAT HOUSE.",
+      "category": "core_agent",
+      "skill_md": "skills/youcan_cro/SKILL.md",
+      "has_rules_yaml": true,
+      "sha256": "77c1a65d2a8d0639"
+    }
+  ]
+}

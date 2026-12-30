@@ -1,0 +1,52 @@
+{
+  "run_id": "20261230_212740_daily_report",
+  "task_key": "daily_report",
+  "title": "Daily Status, Finance Guard & QA Report",
+  "prompt": "Produce today's concise DRIYAT HOUSE daily executive report: (1) Confirmed facts vs `à vérifier` blockers, (2) Finance & Margin Guard status on Ceinture chauffante (189 DH, livraison gratuite), (3) Pending human approvals & open brand QA flags (Carousel Slide 1/4), (4) Top 3 concrete next actions for Younes today.",
+  "max_rounds": 3,
+  "lead_agent": "customer_care_qa",
+  "critics": [
+    "finance_margin_guard",
+    "sheets_drive_ops"
+  ],
+  "provider_used": "dry_run",
+  "finance_verdict": {
+    "status": "SPEND_BLOCKED_MISSING_DATA",
+    "spend_blocked": true,
+    "selling_price_mad": 189.0,
+    "known_unit_cost_mad": 50.0,
+    "gross_spread_before_ops_mad": 139.0,
+    "net_margin_before_ads_mad": null,
+    "net_margin_after_ads_mad": null,
+    "max_breakeven_cpa_mad": null,
+    "missing_fields": [
+      "packaging_extra_mad",
+      "shipping_fee_delivered_mad",
+      "return_fee_rto_mad",
+      "cod_fee_mad",
+      "youcan_fee_per_order_mad",
+      "delivery_rate"
+    ],
+    "reasons": [
+      "Mandatory COD/shipping/RTO/fee inputs are still `à vérifier`. Paid Meta Ads spend is strictly BLOCKED to protect the 1,400 DH remaining capital."
+    ]
+  },
+  "draft_text": "## [ROUND 1 — DRAFT by `customer_care_qa`]\n**Task:** Daily Status, Finance Guard & QA Report\n\n### Verified Baseline Facts\n- **Brand:** `DRIYAT HOUSE` (supersedes legacy `DRIYAT SHOP`)\n- **Palette:** `#F5EDE4` (80% Warm Ivory) · `#754C50` (15% Dusty Burgundy) · `#D9A9A9` (5% Soft Rose)\n- **Product Offer:** Ceinture chauffante — **189 DH**, **livraison gratuite** (YouCan, COD Morocco)\n- **Capital & Samples:** 1,500 DH starting capital · 2 inspection units bought at 50 DH/unit incl. box (100 DH spent) · **1,400 DH** arithmetic remaining\n\n### Finance Guard Verdict: `SPEND_BLOCKED_MISSING_DATA`\n- **Ad spend blocked:** `YES`\n- **Selling price (livraison gratuite):** `189.00 DH`\n- **Known product cost (incl. box):** `50.00 DH`\n- **Gross spread before ALL ops/shipping/RTO/COD/ads:** `139.00 DH` *(NOT net profit!)*\n- **Net margin before ads:** `à vérifier`\n- **Max break-even CPA (per delivered order):** `à vérifier`\n- **Net margin after target CPA:** `à vérifier`\n- **Missing inputs (`à vérifier`):** `packaging_extra_mad`, `shipping_fee_delivered_mad`, `return_fee_rto_mad`, `cod_fee_mad`, `youcan_fee_per_order_mad`, `delivery_rate`\n- **Reason:** Mandatory COD/shipping/RTO/fee inputs are still `à vérifier`. Paid Meta Ads spend is strictly BLOCKED to protect the 1,400 DH remaining capital.\n\n### Open Brand & Product Gaps (`à vérifier`)\n- Product specs (power type, battery life, heat levels, materials, safety shut-off, warranty): `à vérifier`\n- Courier fee, RTO/return fee, COD fee, packaging, YouCan fee, confirmation & delivery rates: `à vérifier`\n- Carousel Slide 1 (`1.png`) contains legacy inner logo card `\"DRIYAT shop\"` -> update to `DRIYAT HOUSE`\n- Carousel Slide 4 (`4.png`) has blank handle after `\"DM US :\"` -> fill Instagram handle\n- Pending owner approvals currently in queue: **0**\n\n### Action Plan (Dry-Run Preview — add `GEMINI_API_KEY` or `GROQ_API_KEY` for full LLM synthesis)\n1. Inspect the 2 physical sample units and fill missing specs in `knowledge_base/02_PRODUCT/CEINTURE_CHAUFFANTE_FACTS.md`.\n2. Get confirmed courier, RTO, COD, and packaging fees and fill `config/unit_economics.json` to unlock the Finance guardrail.\n3. Fix Carousel Slide 1 & Slide 4 before publishing; film real smartphone clips matching existing reels (`driyat-house-reel-01`, `driyat-house-reel-02`).\n",
+  "critiques": {
+    "finance_margin_guard": "**Finance Guard Critique (`SPEND_BLOCKED_MISSING_DATA`):** Verified gross spread is `139.00 DH` (NOT net profit!). Ad spend blocked = `YES`. Any Meta Ads launch must remain blocked and tagged `[APPROVAL_REQUIRED: META_ADS_BUDGET]` until missing inputs are verified.",
+    "sheets_drive_ops": "**Sheets & Drive Ops Critique:** Raw archive preserved untouched (`archive_raw/`), duplicate `instagram-agent__upload2.zip` isolated. Remember: any Drive/Sheets delete or overwrite requires `[APPROVAL_REQUIRED: DRIVE_SHEETS_MUTATION]`."
+  },
+  "final_text": "# Daily Status, Finance Guard & QA Report\n\n> Run ID: `20261230_212740_daily_report` | Provider: `dry_run` | Rounds: `3` | Finance Guard: `SPEND_BLOCKED_MISSING_DATA`\n\n## [ROUND 1 — DRAFT by `customer_care_qa`]\n**Task:** Daily Status, Finance Guard & QA Report\n\n### Verified Baseline Facts\n- **Brand:** `DRIYAT HOUSE` (supersedes legacy `DRIYAT SHOP`)\n- **Palette:** `#F5EDE4` (80% Warm Ivory) · `#754C50` (15% Dusty Burgundy) · `#D9A9A9` (5% Soft Rose)\n- **Product Offer:** Ceinture chauffante — **189 DH**, **livraison gratuite** (YouCan, COD Morocco)\n- **Capital & Samples:** 1,500 DH starting capital · 2 inspection units bought at 50 DH/unit incl. box (100 DH spent) · **1,400 DH** arithmetic remaining\n\n### Finance Guard Verdict: `SPEND_BLOCKED_MISSING_DATA`\n- **Ad spend blocked:** `YES`\n- **Selling price (livraison gratuite):** `189.00 DH`\n- **Known product cost (incl. box):** `50.00 DH`\n- **Gross spread before ALL ops/shipping/RTO/COD/ads:** `139.00 DH` *(NOT net profit!)*\n- **Net margin before ads:** `à vérifier`\n- **Max break-even CPA (per delivered order):** `à vérifier`\n- **Net margin after target CPA:** `à vérifier`\n- **Missing inputs (`à vérifier`):** `packaging_extra_mad`, `shipping_fee_delivered_mad`, `return_fee_rto_mad`, `cod_fee_mad`, `youcan_fee_per_order_mad`, `delivery_rate`\n- **Reason:** Mandatory COD/shipping/RTO/fee inputs are still `à vérifier`. Paid Meta Ads spend is strictly BLOCKED to protect the 1,400 DH remaining capital.\n\n### Open Brand & Product Gaps (`à vérifier`)\n- Product specs (power type, battery life, heat levels, materials, safety shut-off, warranty): `à vérifier`\n- Courier fee, RTO/return fee, COD fee, packaging, YouCan fee, confirmation & delivery rates: `à vérifier`\n- Carousel Slide 1 (`1.png`) contains legacy inner logo card `\"DRIYAT shop\"` -> update to `DRIYAT HOUSE`\n- Carousel Slide 4 (`4.png`) has blank handle after `\"DM US :\"` -> fill Instagram handle\n- Pending owner approvals currently in queue: **0**\n\n### Action Plan (Dry-Run Preview — add `GEMINI_API_KEY` or `GROQ_API_KEY` for full LLM synthesis)\n1. Inspect the 2 physical sample units and fill missing specs in `knowledge_base/02_PRODUCT/CEINTURE_CHAUFFANTE_FACTS.md`.\n2. Get confirmed courier, RTO, COD, and packaging fees and fill `config/unit_economics.json` to unlock the Finance guardrail.\n3. Fix Carousel Slide 1 & Slide 4 before publishing; film real smartphone clips matching existing reels (`driyat-house-reel-01`, `driyat-house-reel-02`).\n\n\n## [ROUND 2 — Peer Critiques Applied]\n- **Finance Guard Critique (`SPEND_BLOCKED_MISSING_DATA`):** Verified gross spread is `139.00 DH` (NOT net profit!). Ad spend blocked = `YES`. Any Meta Ads launch must remain blocked and tagged `[APPROVAL_REQUIRED: META_ADS_BUDGET]` until missing inputs are verified.\n- **Sheets & Drive Ops Critique:** Raw archive preserved untouched (`archive_raw/`), duplicate `instagram-agent__upload2.zip` isolated. Remember: any Drive/Sheets delete or overwrite requires `[APPROVAL_REQUIRED: DRIVE_SHEETS_MUTATION]`.\n\n## [ROUND 3 — FINAL Summary & Gate Check]\n- **Paid Meta Ads Gate:** `BLOCKED`\n- **Human Approval Required Before:** (a) Meta Ads budget changes, (b) YouCan price/promo changes, (c) Drive/Sheets deletes or overwrites.\n- **Next 3 Actions:** (1) Verify product specs from the 2 inspected units, (2) Fill courier/COD/RTO fees in `config/unit_economics.json`, (3) Fix Carousel Slide 1/4 before publishing.\n",
+  "guardrail_report": {
+    "flags": [],
+    "approvals_needed": [
+      "META_ADS_BUDGET",
+      "DRIVE_SHEETS_MUTATION"
+    ],
+    "passed": true
+  },
+  "queued_approvals": [],
+  "telegram_result": {},
+  "gmail_result": {},
+  "rounds_executed": 3
+}

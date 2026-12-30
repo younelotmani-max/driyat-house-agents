@@ -1,0 +1,8 @@
+# Optional integrations (recommended on Python 3.11 / 3.12 virtualenvs)
+python-docx>=1.1.2
+langgraph>=0.2.0
+google-genai>=1.0.0
+groq>=0.11.0
+gspread>=6.1.2
+google-auth>=2.35.0
+google-api-python-client>=2.149.0

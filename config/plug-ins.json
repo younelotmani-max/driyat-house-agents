@@ -1,0 +1,120 @@
+{
+  "project": "DRIYAT HOUSE Multi-Agent System",
+  "budget_mode": "0_DH_FREE_TIER_ONLY",
+  "version": "1.0.0",
+  "llm_providers": [
+    {
+      "id": "gemini",
+      "name": "Google Gemini API (Free Tier)",
+      "priority": 1,
+      "env_key": "GEMINI_API_KEY",
+      "model_env": "GEMINI_MODEL",
+      "default_model": "gemini-3.5-flash-lite",
+      "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+      "cost": "0 DH (free tier rate limits apply)"
+    },
+    {
+      "id": "groq",
+      "name": "Groq API (Free Tier Fallback)",
+      "priority": 2,
+      "env_key": "GROQ_API_KEY",
+      "model_env": "GROQ_MODEL",
+      "default_model": "llama-3.3-70b-versatile",
+      "endpoint": "https://api.groq.com/openai/v1/chat/completions",
+      "cost": "0 DH (free tier rate limits apply)"
+    }
+  ],
+  "notifications": {
+    "gmail_smtp": {
+      "enabled_when_env_present": true,
+      "host": "smtp.gmail.com",
+      "port": 465,
+      "protocol": "SMTP_SSL",
+      "env_keys": ["GMAIL_SENDER", "GMAIL_TO", "GMAIL_APP_PASSWORD"],
+      "cost": "0 DH"
+    },
+    "telegram": {
+      "enabled_when_env_present": true,
+      "optional": true,
+      "env_keys": ["TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"],
+      "cost": "0 DH"
+    }
+  },
+  "automation": {
+    "github_actions": {
+      "workflow_file": ".github/workflows/driyat_agents.yml",
+      "daily_cron_utc": "0 8 * * *",
+      "weekly_cron_utc": "0 9 * * 1",
+      "cost": "0 DH (public repo unlimited / private repo 2000 min/month free)"
+    }
+  },
+  "antigravity_marketplace_plugins": [
+    {
+      "id": "antigravity-plugins-official/plugin/gdrive",
+      "name": "Google Drive",
+      "account": "youn.elotmani@gmail.com",
+      "driyat_folder_id": "187-Vfur02EYawyIDEaafZBaG6e7GLEhD",
+      "used_by": ["sheets_drive_ops"],
+      "mode": "read_and_append_only_without_approval",
+      "install_via": "Antigravity Plugins Manager card",
+      "status": "installed"
+    },
+    {
+      "id": "antigravity-plugins-official/plugin/gsheets",
+      "name": "Google Sheets",
+      "account": "youn.elotmani@gmail.com",
+      "driyat_os_spreadsheet_id": "1Jpo1ojRjrMf3qSasSq5izrWSRWxyycllIUVAg5JykZ8",
+      "used_by": ["sheets_drive_ops", "finance_margin_guard", "customer_care_qa"],
+      "mode": "read_and_append_only_without_approval",
+      "install_via": "Antigravity Plugins Manager card",
+      "status": "installed"
+    },
+    {
+      "id": "antigravity-plugins-partners/plugin/canva",
+      "name": "Canva",
+      "connected_name": "You ness",
+      "connected_id": "oUZrbUEs-mPqgMgXelDCBo",
+      "team_id": "oBZrbRPmwyD9WJK-zGBuNo",
+      "used_by": ["design_reels_creative", "instagram_social"],
+      "mode": "design_briefs_and_templates",
+      "install_via": "Antigravity Plugins Manager card",
+      "status": "installed"
+    },
+    {
+      "id": "antigravity-plugins-official/plugin/github",
+      "name": "GitHub",
+      "used_by": ["sheets_drive_ops", "ci_automation"],
+      "mode": "repo_sync_and_github_actions",
+      "install_via": "Antigravity Plugins Manager card"
+    }
+  ],
+  "local_skill_packs": [
+    {
+      "name": "instagram-agent",
+      "source": "archive_raw/uploads/instagram-agent.zip",
+      "path": "skills/instagram_social/imported_instagram_agent/skills",
+      "skills_count": 13,
+      "status": "installed"
+    }
+  ],
+  "google_sheets_direct_sync": {
+    "optional": true,
+    "env_keys": ["GOOGLE_SERVICE_ACCOUNT_JSON", "GOOGLE_SHEET_ID", "GOOGLE_DRIVE_FOLDER_ID"],
+    "default_safety_mode": "append_only",
+    "delete_or_overwrite_requires_human_approval": true
+  },
+  "human_approval_gates": [
+    {
+      "code": "META_ADS_BUDGET",
+      "description": "Any Meta Ads budget change, launch, or scaling decision"
+    },
+    {
+      "code": "YOUCAN_PRICE_PROMO",
+      "description": "Any YouCan price, discount, bundle price, or promo change"
+    },
+    {
+      "code": "DRIVE_SHEETS_MUTATION",
+      "description": "Any delete or overwrite action in Google Drive or Google Sheets"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+agent_id: instagram_social
+display_name: "Instagram & Social Agent"
+kb_folders:
+  - 01_BRAND
+  - 02_PRODUCT
+  - 04_CONTENT
+linked_skill_packs:
+  - skills/instagram_social/imported_instagram_agent/skills
+approval_gates: []
+forbidden_patterns:
+  - ghir 2 li bqaw
+  - fake review
+  - testimonial
+  - guaranteed relief
+critique_focus:
+  - Natural Moroccan Darija/French voice
+  - First-line hook & feed truncation
+  - Zero fabricated product claims or fake scarcity
